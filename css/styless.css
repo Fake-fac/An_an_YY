@@ -552,3 +552,71 @@ body {
 	border:2px solid #BBB;
 	transition:all 0.8s;
 } */
+
+/* 手机端适配 */
+@media (max-width: 768px) {
+  #cake {
+    margin-left: 50%;
+    transform: translateX(-50%);
+    margin-top: -8em;
+    width: 150px;
+    height: auto;
+  }
+  
+  .velas {
+    margin-left: 50%;
+    transform: translateX(-50%) translateY(-300px);
+    top: 180px;
+    height: 25px;
+  }
+  
+  .happy {
+    left: 50%;
+    top: 35%;
+    transform: translateX(-50%);
+    width: 80%;
+  }
+  
+  .happy img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .button-style1, .button-style2 {
+    top: 60%;
+    width: 40%;
+  }
+  
+  .button-style1 {
+    left: 8%;
+  }
+  
+  .button-style2 {
+    right: 8%;
+  }
+  
+  .link1, .link2 {
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+  }
+  
+  /* 调整背景气泡大小 */
+  .bg-bubbles li {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .bg-bubbles li:nth-child(2),
+  .bg-bubbles li:nth-child(3),
+  .bg-bubbles li:nth-child(4),
+  .bg-bubbles li:nth-child(5),
+  .bg-bubbles li:nth-child(6),
+  .bg-bubbles li:nth-child(7),
+  .bg-bubbles li:nth-child(8),
+  .bg-bubbles li:nth-child(9),
+  .bg-bubbles li:nth-child(10) {
+    width: 40px;
+    height: 40px;
+  }
+}
